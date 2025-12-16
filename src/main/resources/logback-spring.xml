@@ -16,13 +16,21 @@
         </encoder>
     </appender>
 
+    <!-- Appender console -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
     <!-- Logger dédié -->
     <logger name="VIREMENT_LOGGER" level="INFO" additivity="false">
         <appender-ref ref="VIREMENT_FILE"/>
     </logger>
 
-    <!-- Console (optionnel) -->
+    <!-- Console -->
     <root level="INFO">
+        <appender-ref ref="CONSOLE"/>
     </root>
 
 </configuration>

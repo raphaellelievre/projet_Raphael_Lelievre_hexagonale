@@ -15,7 +15,7 @@ public class VirementAspect {
         org.slf4j.LoggerFactory.getLogger("VIREMENT_LOGGER");
 
     @AfterReturning(
-        pointcut = "execution(* com.example.projet_raphael_lelievre.service.CompteService.virement(..))"
+        pointcut = "execution(* com.example.projet_raphael_lelievre.domain.service.CompteService.effectuerVirement(..))"
     )
     public void logVirement(JoinPoint joinPoint) {
 
